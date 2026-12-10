@@ -22,9 +22,9 @@
     "ioredis": "catalog:",
     "pdf-lib": "catalog:",
     "pg": "catalog:",
-    "playwright": "^1.64.0",
-    "sharp": "^0.35.5",
-    "testcontainers": "^12.2.1",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6",
+    "testcontainers": "^12.2.2",
     "zod": "catalog:"
   },
   "devDependencies": {
